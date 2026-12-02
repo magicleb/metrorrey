@@ -1,0 +1,5 @@
+# Versiones probadas con Python 3.10.20 y 3.13.18.
+streamlit==1.65.0
+folium==0.20.0
+streamlit-folium==0.26.2
+tzdata==2026.6    # zona horaria de Monterrey en Windows (pestaña Favoritas)
