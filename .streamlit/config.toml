@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#043C74"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5FA"
+textColor = "#14243D"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Oculta el menú de Streamlit (Rerun, Clear cache, Deploy...).
+toolbarMode = "minimal"
